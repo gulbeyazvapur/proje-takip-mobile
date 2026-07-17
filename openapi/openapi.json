@@ -1,0 +1,45 @@
+{
+  "openapi": "3.0.3",
+  "info": { "title": "Proje Takip API", "version": "1.0.0" },
+  "servers": [{ "url": "http://localhost:5000/api" }],
+  "paths": {
+    "/auth/login": { "post": { "responses": { "200": { "description": "OK" } } } },
+    "/auth/refresh": { "post": { "responses": { "200": { "description": "OK" } } } },
+    "/tasks/me": { "get": { "responses": { "200": { "description": "OK" } } } },
+    "/tasks/{id}": {
+      "get": {
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string", "format": "uuid" }
+          }
+        ],
+        "responses": { "200": { "description": "OK" } }
+      }
+    },
+    "/tasks/{id}/transition": {
+      "post": {
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string", "format": "uuid" }
+          }
+        ],
+        "responses": { "200": { "description": "OK" } }
+      }
+    },
+    "/projects": {
+      "get": { "responses": { "200": { "description": "OK" } } },
+      "post": { "responses": { "201": { "description": "Created" } } }
+    },
+    "/notifications": { "get": { "responses": { "200": { "description": "OK" } } } },
+    "/notification-preferences": {
+      "get": { "responses": { "200": { "description": "OK" } } },
+      "put": { "responses": { "200": { "description": "OK" } } }
+    }
+  }
+}
