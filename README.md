@@ -1,4 +1,20 @@
-# Proje Takip Mobil İstemci
+# Mobile Project and Task Tracker
+
+A React Native and Expo app written in TypeScript for teams to assign tasks, track progress, and review work. Employees can check their assignments, update checklists, and leave comments. Team leads and administrators have role-specific views for managing projects and users.
+
+## Try the demo
+
+From the repository root, run:
+
+```sh
+npm install
+cp .env.example .env
+npm run start
+```
+
+Set `EXPO_PUBLIC_USE_MOCK_API=true` in `.env` before starting Expo to explore the app without a backend. The Turkish guide below lists the demo accounts and explains how to connect to a real API.
+
+## Proje Takip Mobil İstemci
 
 React Native + Expo + TypeScript ile geliştirilmiş proje/görev takip uygulamasıdır. İş paketleri FP-00–FP-21 sırasına göre uygulanmıştır.
 
